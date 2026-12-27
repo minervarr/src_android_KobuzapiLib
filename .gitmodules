@@ -1,0 +1,6 @@
+[submodule "src_KobuzapiLib"]
+	path = src_KobuzapiLib
+	url = https://github.com/minervarr/src_KobuzapiLib.git
+[submodule "src_android_ArchiveEngine"]
+	path = src_android_ArchiveEngine
+	url = https://github.com/minervarr/src_android_ArchiveEngine.git
